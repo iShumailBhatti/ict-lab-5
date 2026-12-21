@@ -1,1 +1,2 @@
 Git is a distributed version control system that helps developers track changes and collaborate on projects.
+GitHub allows developers to share projects and collaborate with others.
